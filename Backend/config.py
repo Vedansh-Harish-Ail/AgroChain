@@ -30,7 +30,7 @@ class Config:
         SQLALCHEMY_DATABASE_URI = f"sqlite:///{DATABASE_PATH}"
 
     # Global frontend URL configuration
-    FRONTEND_URL = os.environ.get('FRONTEND_URL', 'http://localhost:3000')
+    FRONTEND_URL = os.environ.get('FRONTEND_URL', 'https://agrochain-i6zh.onrender.com').rstrip('/')
 
     # SMS Gateway Configurations
     SMS_ENABLED = os.environ.get('SMS_ENABLED', 'False').lower() == 'true'
